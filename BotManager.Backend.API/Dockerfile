@@ -1,5 +1,5 @@
 # Build context: repository root (see docker-compose.yml).
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY BotManager.Backend.API/BotManager.Backend.API.csproj BotManager.Backend.API/
 COPY BotManager.Backend.Bots/BotManager.Backend.Bots.csproj BotManager.Backend.Bots/
